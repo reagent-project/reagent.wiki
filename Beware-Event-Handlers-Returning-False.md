@@ -1,11 +1,13 @@
 ### Event Handlers Returning False
 
 ```
-; There is a trap when writing DOM event handlers.  This code looks innocent enough:
+;; There is a trap when writing DOM event handlers.  This code looks 
+;; innocent enough:
 ;;
 ;;     :on-mouse-out  #(reset! my-over-atom false)
 ;;
-;; But notice that it inadvertently returns false, and returning false means something!!
+;; But notice that it inadvertently returns false, and returning false 
+;; means something!!
 ;;
 ;; v0.11 of ReactJS will invoke  both stopPropagation() and preventDefault()
 ;; on the  event. Almost certainly not what you want.
@@ -23,13 +25,13 @@
 ;;
 ;; Usage Examples:
 ;;
-;;     :on-mouse-out  (handler-fn (reset! my-over-atom false))   ;; notice no # in front reset! form
+;;   :on-mouse-out  (handler-fn (reset! my-over-atom false))   ;; notice no # in front reset! form
 ;;
 ;;
-;;     :on-mouse-out  (handler-fn
-;;                       (reset! over-atom false)     ;; notice: no need for a 'do'
-;;                       (now do something else)
-;;                       (.preventDefault event))     ;; notice access to the 'event'
+;;   :on-mouse-out  (handler-fn
+;;                    (reset! over-atom false)   ;; notice: no need for a 'do'
+;;                    (now do something else)
+;;                    (.preventDefault event))   ;; notice access to the 'event'
 ;;
 
 (defmacro handler-fn
