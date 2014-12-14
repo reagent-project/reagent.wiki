@@ -1,5 +1,3 @@
-### Event Handlers Returning False
-
 ```
 ;; There is a trap when writing DOM event handlers.  This code looks 
 ;; innocent enough:
