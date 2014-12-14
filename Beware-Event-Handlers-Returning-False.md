@@ -7,25 +7,25 @@
 ;;     :on-mouse-out  #(reset! my-over-atom false)
 ;;
 ;; But notice that it inadvertently returns false, and returning false 
-;; means something!!
+;; means something: 
 ;;
-;; v0.11 of ReactJS will invoke  both stopPropagation() and preventDefault()
-;; on the  event. Almost certainly not what you want.
+;;   - v0.11 of ReactJS will invoke  both stopPropagation() and preventDefault()
+;;     on the event. Almost certainly not what you want.
 ;;
-;; Note: v0.12 of ReactJS will do the same as v0.11, except it also issues a
-;; deprecation warning about false returns.
+;;   - v0.12 of ReactJS will do the same as v0.11, except it also issues a
+;;     deprecation warning about false returns.
 ;; 
-;; Note: v0.13 of ReactJS will not interpret a false return at all. 
+;;   - v0.13 of ReactJS will not interpret a false return at all. 
 ;;
 ;; Note: v0.11 and v0.12 of ReactJS only tests explicitly for false, not 
 ;; falsy values. So 'nil' is a safe return value.
 ;;
-;; Below, 'handler-fn' is a macro which will stop you from inadvertently returning
-;; false in a handler.
+;; Below, 'handler-fn' is a macro which will stop you from inadvertently 
+;; returning false in a handler.
 ;;
 ;; Usage Examples:
 ;;
-;;   :on-mouse-out  (handler-fn (reset! over-atom false)) ;; no # before reset! form
+;;   :on-mouse-out  (handler-fn (reset! over-atom false))
 ;;
 ;;
 ;;   :on-mouse-out  (handler-fn
@@ -45,3 +45,5 @@ So, in summary, there are two issues:
 1.  If you **accidently** return false in v0.11 and v0.12 you'll get an unexpected outcome (event cancellation and stopPropagation).  This can be a baffling bug, and its an easy trap to fall into. Use the macro above. 
 2.  if you **deliberately** return false to cause cancellation and `stopPropagation()`, be aware that it won't work in v0.13. 
 
+React code:
+https://github.com/facebook/react/blob/0.12-stable/src/browser/eventPlugins/SimpleEventPlugin.js#L314-L317
