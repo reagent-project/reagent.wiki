@@ -5,7 +5,7 @@ Your reagent app will typically have many `components` - say, more than 5, but l
 
 So they're important and this document describes how to create them.
 
-#### This Is Not An Intro
+#### This Is Not An Introduction
 
 Although I stay as basic as possible, this document isn't an introductory tutorial. You should read it *after* you have already digested [the intro course.](http://reagent-project.github.io/)
 
