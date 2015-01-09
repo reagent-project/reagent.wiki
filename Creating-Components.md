@@ -40,7 +40,7 @@ Ordered by increasing complexity, they are:
 
 In all three cases, a `render` function is provided -- that's the backbone. The three creation methods differ only in terms of what they supply over and above a `renderer`.
 
-##### Form-1: A Simple Function
+### Form-1: A Simple Function
 
 In the simplest case, a `component` collapses down to *only* be a `render` function.  You supply nothing else. 
 
@@ -86,7 +86,7 @@ That isn't valid Hiccup and you'll get a slightly baffling error. You'll have to
      [:div name]])     ;; [:div] containing two nested [:divs]
 ```
 
-##### Form-2:  A Function Returning A Function
+## Form-2:  A Function Returning A Function
 
 Now, let's take one step up in complexity.  Sometimes, a component requires:
   - some setup; or
@@ -133,7 +133,7 @@ So the rookie mistake is to forget to put in the `[a b c]` parameters on the inn
 
 Remember, that outer function is only called once.  So its parameters hold the initial set of parameter values. The renderer on the other hand, is called by reagent many times potentially with alternative parameter values, but unless you repeat the parameters on the renderer it will close over those values in the outer function. As a result, the component will stubbornly only ever render the original state which can be baffling for a beginner.
 
-##### Form-3: A Class With Life Cycle Methods
+## Form-3: A Class With Life Cycle Methods
 
 Now, for the final step in complexity.
 
