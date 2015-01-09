@@ -40,7 +40,7 @@ Ordered by increasing complexity, they are:
 
 In all three cases, a `render` function is provided -- that's the backbone. The three creation methods differ only in terms of what they supply over and above a `renderer`.
 
-### Form-1: A Simple Function
+## Form-1: A Simple Function
 
 In the simplest case, a `component` collapses down to *only* be a `render` function.  You supply nothing else. 
 
