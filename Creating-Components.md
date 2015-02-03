@@ -147,9 +147,9 @@ A `Form-3` component definition looks like this:
 ```cljs
 (defn my-component
   [x y z]  
-  (let [some (local but shared state)      ;; <-- closed over by all lifecycle fns
+  (let [some (local but shared state)      ;; <-- closed over by lifecycle fns
         can  (go here)]   
-     (reagent/create-class                 ;; <--- expects a map of functions 
+     (reagent/create-class                 ;; <-- expects a map of functions 
        {:component-did-mount               ;; the name of a lifecycle function
         #(println "component-did-mount")   ;; your implementation
          
@@ -166,6 +166,8 @@ A `Form-3` component definition looks like this:
     [my-component 1 2 3]         ;; pass in x y z
     (.-body js/document))
 ```
+
+**WARNING** in version 0.5.0 of reagent there's a chance of a breaking change:  the key `:component-function` might well change to `:reagent-render`.  Keep an [eye out here](https://github.com/reagent-project/reagent/issues/47#issuecomment-72527433).  It isn't really a breaking change because `:component-function` was never officially part of the API until 0.5.0 (even though it worked). 
 
 At the time of writing, the official reagent tutorial doesn't show how to do `Form-3` `components` in the way shown above, and instead suggests that you use `with-meta`, which is clumsy and inferior.  So I won't show that method here, but be aware that an alternative way exists to achieve the same outcome.
 
