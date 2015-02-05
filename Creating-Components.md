@@ -160,7 +160,7 @@ A `Form-3` component definition looks like this:
       
      :display-name         "my-component"  ;; for more helpful warnings & errors
 
-     :component-function    ;; aka ':render' function -- odd name
+     :reagent-render        ;; aka ':render' function -- odd name
       (fn [x y z]           ;; remember to repeat parameters
          [:div (str x " " y " " z)]))}))
 
