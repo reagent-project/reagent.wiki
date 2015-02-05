@@ -158,7 +158,7 @@ A `Form-3` component definition looks like this:
       
         ;; other lifecycle funcs can go in here
       
-        :display-name         "my-component"  ;; for more helpful warnings & errors
+        :display-name  "my-component"  ;; for more helpful warnings & errors
 
         :reagent-render        ;; Note:  is not :render
          (fn [x y z]           ;; remember to repeat parameters
