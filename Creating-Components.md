@@ -156,13 +156,13 @@ A `Form-3` component definition looks like this:
         :component-will-mount              ;; the name of a lifecycle function
         #(println "component-will-mount")  ;; your implementation
       
-      ;; other lifecycle funcs can go in here
+        ;; other lifecycle funcs can go in here
       
-     :display-name         "my-component"  ;; for more helpful warnings & errors
+        :display-name         "my-component"  ;; for more helpful warnings & errors
 
-     :reagent-render        ;; aka ':render' function -- odd name
-      (fn [x y z]           ;; remember to repeat parameters
-         [:div (str x " " y " " z)]))}))
+        :reagent-render        ;; Note:  is not :render
+         (fn [x y z]           ;; remember to repeat parameters
+            [:div (str x " " y " " z)]))}))
 
 (reagent/render-component 
     [my-component 1 2 3]         ;; pass in x y z
