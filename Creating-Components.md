@@ -158,6 +158,8 @@ A `Form-3` component definition looks like this:
       
       ;; other lifecycle funcs can go in here
       
+     :display-name         "my-component"  ;; for more helpful warnings & errors
+
      :component-function    ;; aka ':render' function -- odd name
       (fn [x y z]           ;; remember to repeat parameters
          [:div (str x " " y " " z)]))}))
@@ -181,6 +183,10 @@ Its a trap to mistakenly use `:render` because you won't get any errors, **excep
 **Rookie mistake**
 
 While you can override `component-should-update` to achieve some performance improvements, you probably shouldn't unless you really, really know what you are doing. Resist the urge. Your current performance is just fine. :-)
+
+**Rookie mistake**
+
+Leaving out a `:display-name` entry.  When you leave it out, Reagent and React have no way of knowing the name of the component causing a problem. The warnings and errors won't tell you where to look. 
 
 ## Final Note
 
