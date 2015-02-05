@@ -169,16 +169,15 @@ A `Form-3` component definition looks like this:
     (.-body js/document))
 ```
 
-**WARNING** in version 0.5.0 of reagent there's a chance of a breaking change:  the key `:component-function` might well change to `:reagent-render`.  Keep an [eye out here](https://github.com/reagent-project/reagent/issues/47#issuecomment-72527433).  It isn't really a breaking change because `:component-function` was never officially part of the API until 0.5.0 (even though it worked). 
-
 At the time of writing, the official reagent tutorial doesn't show how to do `Form-3` `components` in the way shown above, and instead suggests that you use `with-meta`, which is clumsy and inferior.  So I won't show that method here, but be aware that an alternative way exists to achieve the same outcome.
 
 **Rookie mistake**
 
-In the code sample above, notice that the renderer function is identified via an odd keyword in the map given to `reagent/create-class`. It's called `:component-function` rather than the more obvious `:render`. 
+In the code sample above, notice that the renderer function is identified via an odd keyword in the map given to `reagent/create-class`. It's called `:reagent-render` rather than the shorter, more obvious `:render`. 
 
 Its a trap to mistakenly use `:render` because you won't get any errors, **except** the function you supply will only ever be called with one parameter, and it won't be the one you expect. [Some details here](https://github.com/reagent-project/reagent/issues/47#issuecomment-61056999).
 
+**WARNING** prior to version 0.5.0 you had to use the key `:component-function` instead of `:reagent-render`.
 
 **Rookie mistake**
 
@@ -186,7 +185,7 @@ While you can override `component-should-update` to achieve some performance imp
 
 **Rookie mistake**
 
-Leaving out a `:display-name` entry.  When you leave it out, Reagent and React have no way of knowing the name of the component causing a problem. The warnings and errors won't tell you where to look. 
+Leaving out the `:display-name` entry.  If you leave it out, Reagent and React have no way of knowing the name of the component causing a problem. As a result, the warnings and errors they generate won't be as informative. 
 
 ## Final Note
 
