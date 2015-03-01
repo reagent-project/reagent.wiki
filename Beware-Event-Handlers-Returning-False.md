@@ -31,7 +31,7 @@ returning false in a handler.
 ```
 
 
-## Usage Examples:
+### Usage Examples:
 ```
 :on-mouse-out  (handler-fn (reset! over-atom false))
 ```
