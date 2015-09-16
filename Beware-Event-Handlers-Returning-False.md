@@ -1,51 +1,41 @@
-
-There is a trap when writing DOM event handlers. Notice we are talking here about DOM event handlers, not re-frame event handlers.
+There is a trap when writing DOM event handlers that might return false. (We are talking here about DOM event handlers, not re-frame event handlers.)
 
 This code looks innocent enough:
 ```
-    :on-mouse-out  #(reset! my-over-atom false)
+:on-mouse-out #(reset! mouse-over-atom false)
 ```
 
-But notice that it inadvertently returns false, and returning false 
-means something: 
-  - v0.11 of React will invoke  both stopPropagation() and preventDefault()
-    on the event. Almost certainly not what you want.
+But notice that it inadvertently returns false, and returning false means something: React will stop event propagation by invoking both stopPropagation() and preventDefault() on the event. This is almost certainly not what you want.
 
-  - v0.12 of React will do the same as v0.11, except it also issues a
-    deprecation warning about false returns.
- 
-  - v0.13 of React will not interpret a false return at all. 
+Furthermore, React v0.12 and 0.13 issue a deprecation warning, noting that this behavior will be ignored in a future release.
 
-Note: v0.11 and v0.12 of React only test explicitly for false, not 
-falsy values. So 'nil' is a safe return value.
+Note: the return value is tested explicitly for false, not falsy values. So 'nil' is a safe return value.
+
+Relevant code in React [v0.11](https://github.com/facebook/react/blob/0.11-stable/src/browser/eventPlugins/SimpleEventPlugin.js#L310-L313), [v0.12](https://github.com/facebook/react/blob/0.12-stable/src/browser/eventPlugins/SimpleEventPlugin.js#L314-L317), [v0.13](https://github.com/facebook/react/blob/0.12-stable/src/browser/eventPlugins/SimpleEventPlugin.js#L314-L317).
 
 ## Solution 
 
-Below, 'handler-fn' is a macro which will stop you from inadvertently 
+Below, `handler-fn` is a macro which will stop you from inadvertently 
 returning false in a handler.
 
 ```
 (defmacro handler-fn
   ([& body]
-    `(fn [~'event] ~@body nil)))  ;; force return nil
+    `(fn [~'event] ~@body nil)))  ; always return nil
 ```
 
-
-### Usage Examples:
+Usage Examples:
 ```
-:on-mouse-out  (handler-fn (reset! over-atom false))
+:on-mouse-out (handler-fn (reset! mouse-over-atom false))
 ```
 ```
-:on-mouse-out  (handler-fn
-                    (reset! over-atom false)   ;; notice: no need for a 'do'
-                    (now do something else)
-                    (.preventDefault event))   ;; notice access to the 'event'
+:on-mouse-out (handler-fn
+                (reset! mouse-over-atom false)   ; note: no need for a 'do'
+                ; now do something else
+                (.preventDefault event))         ; explicitly prevent event propagation
 ```
 
-So, in summary, there are two issues:
+In summary, there are two issues:
 
-1.  If you **accidently** return false in v0.11 and v0.12 you'll get an unexpected outcome (event cancellation and stopPropagation).  This can be a baffling bug, and its an easy trap to fall into. Use the macro above. 
-2.  if you **deliberately** return false to cause event cancellation and `stopPropagation()`, be aware that it won't work in v0.13. 
-
-React code of interest:
-https://github.com/facebook/react/blob/0.12-stable/src/browser/eventPlugins/SimpleEventPlugin.js#L314-L317
+1.  If you **accidentally** return false in v0.11, v0.12, and v0.13, you'll get an unexpected outcome (preventDefault and stopPropagation). This can be a baffling bug, and it's an easy trap to fall into. Use the macro above to always return nil.
+2.  if you **deliberately** return false to cause event cancellation and `stopPropagation()`, be aware that this won't work in an (unspecified) future version.  Use the macro above with an explicit call to `(.preventDefault event)` to get the desired behavior.
