@@ -1,0 +1,1 @@
+A documentation of reagent's api is available online [here](http://blog.ducky.io/reagent-docs/index.html).
