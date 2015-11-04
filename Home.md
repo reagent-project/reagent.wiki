@@ -1,1 +1,10 @@
 Welcome to the reagent wiki!
+
+A good source of information to learn how reagent works are [unit tests](https://github.com/reagent-project/reagent/tree/master/test/reagenttest).
+You can also check the [API Documentation](https://ducky427.github.io/reagent-docs).
+
+Other things you could need:
+- [Detailed intro with live examples](http://reagent-project.github.io/)
+- [News](http://reagent-project.github.io/news/index.html)
+- [Reagent Project Mailing List](https://groups.google.com/forum/#!forum/reagent-project)
+- [Clojurians slack community](http://clojurians.net/). A channel `#reagent` is available if you have questions or want to talk about the project.
