@@ -6,3 +6,4 @@
 * [Hface](https://github.com/tolitius/hface) - Look your Hazelcast cluster in the face!
 * [ladder](https://github.com/boxed/ladder) - Run a ladder style competition with ELO rankings
 * [flux-challenge-reagent](https://github.com/fbecart/flux-challenge-reagent) - Solution to the [Flux Challenge](https://github.com/staltz/flux-challenge)
+* [Payback (aka beven)](https://github.com/skrat/beven) - Trip costs calculator / splitter [live](http://payback.struna.me/)
