@@ -3,7 +3,7 @@
 * [Friendly Reader](https://github.com/clojurecup2014/friendly) - Web RSS Reader - [screenshot](http://i.imgur.com/En7R4xz.png)
 * [Zombie Dice Scorecard](https://yobriefca.se/zombie-dice/) - A basic score tracking app for Zombie Dice (dice game). [Source](https://github.com/kouphax/zombie-dice).
 * [LeaderboardX](http://leaderboardx.herokuapp.com/) - A graph building tool that Pageranks nodes (Sociogram)
-* [Hface](https://github.com/tolitius/hface) - Look your Hazelcast cluster in the face!
+* [hface](https://github.com/tolitius/hface) - Look your Hazelcast cluster in the face!
 * [ladder](https://github.com/boxed/ladder) - Run a ladder style competition with ELO rankings
 * [flux-challenge-reagent](https://github.com/fbecart/flux-challenge-reagent) - Solution to the [Flux Challenge](https://github.com/staltz/flux-challenge)
 * [Payback (aka beven)](http://payback.struna.me/) - Trip costs calculator / splitter [\[source\]](https://github.com/skrat/beven)
