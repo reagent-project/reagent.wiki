@@ -1,3 +1,3 @@
 * [Jot](https://github.com/scttnlsn/jot) - A mobile web app for your plain text notes
 * [Friendly Reader](https://github.com/clojurecup2014/friendly) - Web RSS Reader - [screenshot](http://i.imgur.com/En7R4xz.png)
-* [Zombie Dice Scorecard](https://yobriefca.se/zombie-dice/) - A basic score tracking app for Zombie Dice (dice game)
+* [Zombie Dice Scorecard](https://yobriefca.se/zombie-dice/) - A basic score tracking app for Zombie Dice (dice game). [Source](https://github.com/kouphax/zombie-dice).
