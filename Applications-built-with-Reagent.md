@@ -7,3 +7,4 @@
 * [ladder](https://github.com/boxed/ladder) - Run a ladder style competition with ELO rankings
 * [flux-challenge-reagent](https://github.com/fbecart/flux-challenge-reagent) - Solution to the [Flux Challenge](https://github.com/staltz/flux-challenge)
 * [Payback (aka beven)](http://payback.struna.me/) - Trip costs calculator / splitter [\[source\]](https://github.com/skrat/beven)
+* [Ninja Tools] - Find tools that work with the tools that you use [source code](https://github.com/carouselapps/ninjatools).
