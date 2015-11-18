@@ -3,3 +3,4 @@
 * [Zombie Dice Scorecard](https://yobriefca.se/zombie-dice/) - A basic score tracking app for Zombie Dice (dice game). [Source](https://github.com/kouphax/zombie-dice).
 * [LeaderboardX](http://leaderboardx.herokuapp.com/) - A graph building tool that Pageranks nodes (Sociogram)
 * [Hface](https://github.com/tolitius/hface) - Look your Hazelcast cluster in the face!
+* [ladder](https://github.com/boxed/ladder) - Run a ladder style competition with ELO rankings
