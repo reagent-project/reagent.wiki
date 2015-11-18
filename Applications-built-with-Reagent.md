@@ -1,1 +1,2 @@
-* [Jot](https://github.com/scttnlsn/jot)
+* [Jot](https://github.com/scttnlsn/jot) - A mobile web app for your plain text notes
+* [Friendly Reader](https://github.com/clojurecup2014/friendly) - Web RSS Reader - [screenshot](http://i.imgur.com/En7R4xz.png)
