@@ -1,4 +1,5 @@
 * [asciinema-player](https://github.com/asciinema/asciinema-player) - Player for terminal session recordings
+* [Akiee](http://rockiger.com/en/akiee/) - cross platform, kanban like, task manager that stores its tasks in a markdown file [\[Source\]](https://github.com/rockiger/akiee) [\[Screenshot\]](http://rockiger.com/static/img/akiee-leader-626.jpg)
 * [Jot](https://github.com/scttnlsn/jot) - A mobile web app for your plain text notes
 * [Friendly Reader](https://github.com/clojurecup2014/friendly) - Web RSS Reader - [screenshot](http://i.imgur.com/En7R4xz.png)
 * [Zombie Dice Scorecard](https://yobriefca.se/zombie-dice/) - A basic score tracking app for Zombie Dice (dice game). [Source](https://github.com/kouphax/zombie-dice).
