@@ -9,3 +9,4 @@
 * [flux-challenge-reagent](https://github.com/fbecart/flux-challenge-reagent) - Solution to the [Flux Challenge](https://github.com/staltz/flux-challenge)
 * [Payback (aka beven)](http://payback.struna.me/) - Trip costs calculator / splitter [\[source\]](https://github.com/skrat/beven)
 * [Ninja Tools](http://tools.screensaver.ninja) - Find tools that work with the tools that you use [source code](https://github.com/carouselapps/ninjatools).
+* [Semira](https://github.com/remvee/semira) - Streams audio from your server to your browser.  Supports recoding MP3, FLAC, OGG, M4A files through gstreamer.
