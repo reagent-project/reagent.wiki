@@ -21,7 +21,7 @@ Please feel free to add useful links below!
 ## How-Tos
 
 - [Reagent Cookbook](https://github.com/reagent-project/reagent-cookbook): Examples of how to accomplish specific tasks in a Reagent webapp
-- Lambda Island Episodes on Reagent: [1](https://lambdaisland.com/episodes/react-app-clojurescript) [2](https://lambdaisland.com/episodes/reagent) [3](https://lambdaisland.com/episodes/reagent-2-cursors) [4](https://lambdaisland.com/episodes/reagent-3-keys-lifecycle-methods) (paid content)
+- Lambda Island Videos on Reagent: [1](https://lambdaisland.com/episodes/react-app-clojurescript) [2](https://lambdaisland.com/episodes/reagent) [3](https://lambdaisland.com/episodes/reagent-2-cursors) [4](https://lambdaisland.com/episodes/reagent-3-keys-lifecycle-methods) (paid content)
 
 ## Special Topics
 
