@@ -27,6 +27,7 @@ Please feel free to add useful links below!
 ### State Management: re-frame
 
 - [The re-frame Manifesto](https://github.com/Day8/re-frame)
+- [re-frame documentation](https://github.com/Day8/re-frame/tree/master/docs)
 
 ### Misc
 
