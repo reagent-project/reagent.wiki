@@ -37,3 +37,4 @@ Please feel free to add useful links below!
 - [Props, Children & Component Lifecycle](https://www.martinklepsch.org/posts/props-children-and-component-lifecycle-in-reagent.html)
 - [Using props in lifecycle hooks](http://nils-blum-oeste.net/clojurescripts-reagent-using-props-in-lifecycle-hooks/)
 - [Interactive Reagent Snippets](http://blog.klipse.tech/reagent/2016/12/31/reagent-in-klipse.html)
+- [More advanced Reagent techniques](https://github.com/Day8/re-frame/wiki/More-advanced-Reagent-techniques)
