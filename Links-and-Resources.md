@@ -21,3 +21,4 @@ Please feel free to add useful links below!
 - [Reagent Mysteries: Vectors and Sequences](https://presumably.de/reagent-mysteries-part-1-vectors-and-sequences.html)
 - [Reagent Mysteries: Reloading](https://presumably.de/reagent-mysteries-part-2-reloading.html)
 - [Reagent Mysteries: Manipulating the DOM](https://presumably.de/reagent-mysteries-part-3-manipulating-the-dom.html)
+- [Props, Children & Component Lifecycle](https://www.martinklepsch.org/posts/props-children-and-component-lifecycle-in-reagent.html)
