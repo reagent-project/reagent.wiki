@@ -27,3 +27,4 @@ Please feel free to add useful links below!
 - [Reagent Mysteries: Manipulating the DOM](https://presumably.de/reagent-mysteries-part-3-manipulating-the-dom.html)
 - [Props, Children & Component Lifecycle](https://www.martinklepsch.org/posts/props-children-and-component-lifecycle-in-reagent.html)
 - [Using props in lifecycle hooks](http://nils-blum-oeste.net/clojurescripts-reagent-using-props-in-lifecycle-hooks/)
+- [Interactive Reagent Snippets](http://blog.klipse.tech/reagent/2016/12/31/reagent-in-klipse.html)
