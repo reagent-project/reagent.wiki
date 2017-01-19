@@ -1,4 +1,4 @@
-# List of Resources about Reagent
+# Links and Resources about Reagent
 
 This page collects reading material about Reagent. It is intended to include high-quality tutorials, articles and documentation useful for anyone who wants to learn about Reagent, both as a novice or more advanced learner.
 
