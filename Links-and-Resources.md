@@ -18,12 +18,17 @@ Please feel free to add useful links below!
 - [Creating Reagent Components](https://github.com/Day8/re-frame/wiki/Creating%20Reagent%20Components)
 - [Using [] instead of ()](https://github.com/Day8/re-frame/wiki/Using-%5B%5D-instead-of-%28%29)
 
-
 ## How-Tos
 
 - [Reagent Cookbook](https://github.com/reagent-project/reagent-cookbook): Examples of how to accomplish specific tasks in a Reagent webapp
 
 ## Special Topics
+
+### State Management: re-frame
+
+- [The re-frame Manifesto](https://github.com/Day8/re-frame)
+
+### Misc
 
 - [Reagent Mysteries: Vectors and Sequences](https://presumably.de/reagent-mysteries-part-1-vectors-and-sequences.html)
 - [Reagent Mysteries: Reloading](https://presumably.de/reagent-mysteries-part-2-reloading.html)
