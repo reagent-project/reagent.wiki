@@ -16,7 +16,7 @@ Please feel free to add useful links below!
 - [Reagent Deep Dive Part 2](http://timothypratley.blogspot.de/2017/01/reagent-deep-dive-part-2.html)
 - [Reagent Deep Dive Part 3](http://timothypratley.blogspot.de/2017/01/reagent-deep-dive-part-3.html)
 
-## Advanced Topics
+## Special Topics
 
 - [Reagent Mysteries: Vectors and Sequences](https://presumably.de/reagent-mysteries-part-1-vectors-and-sequences.html)
 - [Reagent Mysteries: Reloading](https://presumably.de/reagent-mysteries-part-2-reloading.html)
