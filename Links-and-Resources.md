@@ -15,6 +15,9 @@ Please feel free to add useful links below!
 - [Reagent Deep Dive Part 1](http://timothypratley.blogspot.de/2017/01/reagent-deep-dive-part-1.html)
 - [Reagent Deep Dive Part 2](http://timothypratley.blogspot.de/2017/01/reagent-deep-dive-part-2.html)
 - [Reagent Deep Dive Part 3](http://timothypratley.blogspot.de/2017/01/reagent-deep-dive-part-3.html)
+- [Creating Reagent Components](https://github.com/Day8/re-frame/wiki/Creating%20Reagent%20Components)
+- [Using [] instead of ()](https://github.com/Day8/re-frame/wiki/Using-%5B%5D-instead-of-%28%29)
+
 
 ## How-Tos
 
