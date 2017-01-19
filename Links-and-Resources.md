@@ -16,6 +16,8 @@ Please feel free to add useful links below!
 - [Reagent Deep Dive Part 2](http://timothypratley.blogspot.de/2017/01/reagent-deep-dive-part-2.html)
 - [Reagent Deep Dive Part 3](http://timothypratley.blogspot.de/2017/01/reagent-deep-dive-part-3.html)
 
+***
+
 - [Reagent Cookbook](https://github.com/reagent-project/reagent-cookbook): Examples of how to accomplish specific tasks in a Reagent webapp
 
 ## Special Topics
