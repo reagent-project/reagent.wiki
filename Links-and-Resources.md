@@ -25,7 +25,7 @@ Start an empty Reagent project with build tooling, reloading and REPL already se
 
 - [Chestnut](https://github.com/plexus/chestnut) has a `+reagent` flag
 - [Tenzing](https://github.com/martinklepsch/tenzing) has a `+reagent` flag
-- [Reagent Fronted Template](https://github.com/reagent-project/reagent-frontend-template)
+- [Reagent Frontend Template](https://github.com/reagent-project/reagent-frontend-template)
 
 ## How-Tos
 
