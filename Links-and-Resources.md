@@ -19,6 +19,14 @@ Please feel free to add useful links below!
 - [Creating Reagent Components](https://github.com/Day8/re-frame/wiki/Creating%20Reagent%20Components)
 - [Using [] instead of ()](https://github.com/Day8/re-frame/wiki/Using-%5B%5D-instead-of-%28%29)
 
+## Project Templates
+
+Start an empty Reagent project with build tooling, reloading and REPL already set up.
+
+- [Chestnut](https://github.com/plexus/chestnut) has a `+reagent` flag
+- [Tenzing](https://github.com/martinklepsch/tenzing) has a `+reagent` flag
+- [Reagent Fronted Template](https://github.com/reagent-project/reagent-frontend-template)
+
 ## How-Tos
 
 - [Reagent Cookbook](https://github.com/reagent-project/reagent-cookbook): Examples of how to accomplish specific tasks in a Reagent webapp
