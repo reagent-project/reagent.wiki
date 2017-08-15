@@ -13,11 +13,11 @@ Please feel free to add useful links below!
 ## Getting Started
 
 - [Reagent Deep Dive Part 1](http://timothypratley.blogspot.com/2017/01/reagent-deep-dive-part-1.html)
-- [Reagent Deep Dive Part 2](http://timothypratley.blogspot.com/2017/01/reagent-deep-dive-part-2.html)
-- [Reagent Deep Dive Part 3](http://timothypratley.blogspot.com/2017/01/reagent-deep-dive-part-3.html)
+- [Reagent Deep Dive Part 2](http://timothypratley.blogspot.com/2017/01/reagent-deep-dive-part-2-lifecycle-of.html)
+- [Reagent Deep Dive Part 3](http://timothypratley.blogspot.com/2017/01/reagent-deep-dive-part-3-sequences.html)
 - [Reagent Deep Dive Part 4](http://timothypratley.blogspot.com/2017/01/reagent-deep-dive-part-4-application.html)
 - [Creating Reagent Components](https://github.com/Day8/re-frame/wiki/Creating%20Reagent%20Components)
-- [Using [] instead of ()](https://github.com/Day8/re-frame/wiki/Using-%5B%5D-instead-of-%28%29)
+- [Using [] instead of ()](https://github.com/Day8/re-frame/wiki/Using-%5Bsquare-brackets%5D-instead-of-%28parentheses%29)
 
 ## Project Templates
 
