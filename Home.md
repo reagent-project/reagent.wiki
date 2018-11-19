@@ -1,7 +1,7 @@
 Welcome to the reagent wiki!
 
 A good source of information to learn how reagent works are [unit tests](https://github.com/reagent-project/reagent/tree/master/test/reagenttest).
-You can also check the [API Documentation](http://ducky427.github.io/reagent-docs).
+You can also check the [API Documentation](http://reagent-project.github.io/docs/master/).
 
 Other things you could need:
 - [Detailed intro with live examples](http://reagent-project.github.io/)
