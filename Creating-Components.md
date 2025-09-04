@@ -1,1 +1,1 @@
-Moved to:  https://github.com/Day8/re-frame/wiki/Creating-Reagent-Components
+Moved to: https://github.com/reagent-project/reagent/blob/master/doc/CreatingReagentComponents.md
